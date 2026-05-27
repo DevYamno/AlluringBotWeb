@@ -1,0 +1,2 @@
+# AlluringBotWeb
+AlluringBot Command List
