@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Setup — AlluringBot</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="https://cdn.discordapp.com/attachments/1503028131756245002/1508776849189244979/standard.gif" />
+</head>
+<body>
+
+<!-- ── Navbar ── -->
+<nav class="navbar">
+  <a class="nav-logo" href="index.html">
+    <img src="https://cdn.discordapp.com/attachments/1503028131756245002/1508776849189244979/standard.gif" alt="AlluringBot" />
+    AlluringBot
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="commands.html">Commands</a></li>
+    <li><a href="setup.html" class="active">Setup</a></li>
+    <li><a href="https://discord.com/invite/ruang-tengah-942721138545541141" target="_blank">Support</a></li>
+    <li><a href="https://discord.com/oauth2/authorize?client_id=1507734512505721045&permissions=1989022877560246&integration_type=0&scope=bot" target="_blank" class="nav-cta">Invite Bot</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- ── Header ── -->
+<div style="padding:8rem 2rem 3rem;text-align:center;background:radial-gradient(ellipse 60% 40% at 50% 0%,rgba(124,111,247,0.12) 0%,transparent 70%)">
+  <div class="section-label">⚙️ Setup Guide</div>
+  <h1 style="font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;margin:0.8rem 0;">Cara Setup Bot</h1>
+  <p style="color:var(--text-secondary);max-width:500px;margin:0 auto;">
+    Panduan lengkap dari invite bot hingga konfigurasi fitur-fitur utama.
+  </p>
+</div>
+
+<!-- ── Setup Bot di Server ── -->
+<section>
+  <div class="section-header">
+    <div class="section-label">🚀 Mulai</div>
+    <h2>Setup Bot di Server</h2>
+  </div>
+  <div class="setup-steps">
+
+    <div class="step">
+      <div class="step-number">1</div>
+      <div class="step-content">
+        <h3>Invite Bot ke Server</h3>
+        <p>Klik tombol invite dan pilih server tujuan. Pastikan kamu punya izin <strong>Manage Server</strong>.</p>
+        <a class="btn btn-primary" style="display:inline-flex;margin-top:0.5rem;"
+           href="https://discord.com/oauth2/authorize?client_id=1507734512505721045&permissions=1989022877560246&integration_type=0&scope=bot"
+           target="_blank">➕ Invite Bot</a>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">2</div>
+      <div class="step-content">
+        <h3>Cek Prefix Default</h3>
+        <p>Prefix default bot adalah <code style="color:var(--accent)">></code>. Kamu bisa tag bot untuk melihat prefix yang aktif.</p>
+        <div class="code-block">@AlluringBot <span style="color:var(--text-muted)">→ bot akan balas dengan prefix aktif</span></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <h3>Ganti Prefix (Opsional)</h3>
+        <p>Ganti prefix sesuai keinginan dengan command setprefix. Butuh izin <strong>Manage Server</strong>.</p>
+        <div class="code-block">>setprefix !</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">4</div>
+      <div class="step-content">
+        <h3>Set Auto-Role (Opsional)</h3>
+        <p>Role yang otomatis diberikan ke member baru saat join server.</p>
+        <div class="code-block">>autorole @NamаRole</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">5</div>
+      <div class="step-content">
+        <h3>Aktifkan Automod (Opsional)</h3>
+        <p>Proteksi otomatis dari spam dan link berbahaya.</p>
+        <div class="code-block">>antilink on<br/>>antispam on</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── Setup Musik ── -->
+<section style="background:var(--bg-secondary);margin:0;padding:4rem 2rem;">
+  <div class="section-header">
+    <div class="section-label">🎵 Musik</div>
+    <h2>Setup Musik</h2>
+  </div>
+  <div class="setup-steps">
+
+    <div class="step">
+      <div class="step-number">1</div>
+      <div class="step-content">
+        <h3>Join Voice Channel</h3>
+        <p>Masuk ke voice channel dulu, lalu ketik command play. Bot akan otomatis join.</p>
+        <div class="code-block">>play <span class="str">nama lagu atau URL Spotify/YouTube</span></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">2</div>
+      <div class="step-content">
+        <h3>Aktifkan 24/7 (Opsional)</h3>
+        <p>Bot tidak akan keluar voice channel meskipun tidak ada yang mendengarkan.</p>
+        <div class="code-block">>247 on</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <h3>Filter Audio</h3>
+        <p>Terapkan efek audio seperti bassboost, nightcore, 8D, dll.</p>
+        <div class="code-block">>filter bassboost<br/>>filter nightcore<br/>>filter 8d</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">4</div>
+      <div class="step-content">
+        <h3>Playlist Pribadi</h3>
+        <p>Buat dan simpan playlist musik pribadi yang bisa di-load kapan saja.</p>
+        <div class="code-block">
+          >plcreate <span class="str">NamaPlaylist</span><br/>
+          >play <span class="str">lagu</span> <span class="comment">— tambah ke queue dulu</span><br/>
+          >plload <span class="str">NamaPlaylist</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── Setup Global Chat ── -->
+<section>
+  <div class="section-header">
+    <div class="section-label">🌐 Global Chat</div>
+    <h2>Setup Global Chat</h2>
+    <p>Hubungkan channel servermu dengan server lain untuk chat bersama.</p>
+  </div>
+  <div class="setup-steps">
+
+    <div class="step">
+      <div class="step-number">1</div>
+      <div class="step-content">
+        <h3>Buat Channel Khusus</h3>
+        <p>Buat channel baru di server, misalnya <code style="color:var(--accent)">#global-chat</code>. Disarankan channel terpisah agar tidak campur dengan chat biasa.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">2</div>
+      <div class="step-content">
+        <h3>Daftarkan Channel</h3>
+        <p>Ketik command berikut di dalam channel yang ingin dijadikan global chat. Butuh izin <strong>Manage Server</strong>.</p>
+        <div class="code-block">>globalchat setup</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <h3>Lihat Aturan</h3>
+        <p>Bagikan aturan global chat ke member servermu agar tidak terjadi pelanggaran.</p>
+        <div class="code-block">>globalchat rules</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">4</div>
+      <div class="step-content">
+        <h3>Ban User Pelanggar (Owner Bot)</h3>
+        <p>Jika ada user yang melanggar aturan, owner bot bisa ban mereka dari global chat.</p>
+        <div class="code-block">>globalchat ban @user <span class="str">alasan</span><br/>>globalchat unban @user</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">5</div>
+      <div class="step-content">
+        <h3>Nonaktifkan Global Chat</h3>
+        <p>Jika ingin keluar dari global chat, gunakan command remove.</p>
+        <div class="code-block">>globalchat remove</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── Tips ── -->
+<section style="background:var(--bg-secondary);margin:0;padding:4rem 2rem;">
+  <div class="section-header">
+    <div class="section-label">💡 Tips</div>
+    <h2>Tips Penggunaan</h2>
+  </div>
+  <div style="max-width:720px;margin:0 auto;display:grid;gap:1rem;">
+    <div class="feature-card">
+      <div class="feature-icon">🔒</div>
+      <h3>Channel yang Diabaikan</h3>
+      <p>Gunakan <code style="color:var(--accent)">>ignore #channel</code> agar bot tidak merespons command di channel tertentu, misalnya channel rules.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📋</div>
+      <h3>Lihat Semua Config</h3>
+      <p>Gunakan <code style="color:var(--accent)">>config</code> untuk melihat semua pengaturan yang aktif di server kamu saat ini.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">❓</div>
+      <h3>Butuh Bantuan?</h3>
+      <p>Join <a href="https://discord.com/invite/ruang-tengah-942721138545541141" target="_blank" style="color:var(--accent)">server support</a> atau ketik <code style="color:var(--accent)">>help</code> untuk daftar command lengkap.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="commands.html">Commands</a>
+    <a href="setup.html">Setup</a>
+    <a href="https://discord.com/invite/ruang-tengah-942721138545541141" target="_blank">Support Server</a>
+  </div>
+  <p>Powered By Yamno Development 🌙 &nbsp;•&nbsp; AlluringBot</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
